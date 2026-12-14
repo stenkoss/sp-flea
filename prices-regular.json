@@ -14037,7 +14037,7 @@
         "priceMin": 20000,
         "price": 20000,
         "offerCount": 1,
-        "timestamp": 1794625682000
+        "timestamp": 1792540800000
     },
     "6570249f1419851aef03e709": {
         "priceMin": 50000,
@@ -16827,7 +16827,7 @@
         "priceMin": 3126,
         "price": 3126,
         "offerCount": 1,
-        "timestamp": 1796930882000
+        "timestamp": 1796938082000
     },
     "5ba26b01d4351e0085325a51": {
         "priceMin": 752,
@@ -18198,10 +18198,10 @@
         "timestamp": 1795696082000
     },
     "6194f2df645b5d229654ad77": {
-        "priceMin": 900,
-        "price": 900,
+        "priceMin": 5000,
+        "price": 5000,
         "offerCount": 1,
-        "timestamp": 1794635882000
+        "timestamp": 1792022400000
     },
     "6194f3286db0f2477964e67d": {
         "priceMin": 10000,
@@ -19374,10 +19374,10 @@
         "timestamp": 1782000000000
     },
     "66ffe6916f11538c7d0581e1": {
-        "priceMin": 9999,
-        "price": 9999,
+        "priceMin": 3250,
+        "price": 3250,
         "offerCount": 1,
-        "timestamp": 1794622082000
+        "timestamp": 1791504000000
     },
     "66ffe6c36f11538c7d0581e3": {
         "priceMin": 14567,
