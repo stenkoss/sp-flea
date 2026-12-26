@@ -17598,10 +17598,10 @@
         "timestamp": 1798213084000
     },
     "5e87071478f43e51ca2de5e1": {
-        "priceMin": 10000,
-        "price": 10000,
+        "priceMin": 20000,
+        "price": 20000,
         "offerCount": 1,
-        "timestamp": 1795702685000
+        "timestamp": 1794355200000
     },
     "5e87080c81c4ed43e83cefda": {
         "priceMin": 2000,
